@@ -16,3 +16,9 @@ Dit is het uiteindelijke resultaat geworden:
 
 ### 💻 Desktop
 ![image](https://github.com/Amberhva/your-tribe-for-life-profile-card/assets/112861033/b17778f2-29f7-4f46-a08b-05f087205f12)
+
+## 📅 Data-model
+Voor mijn profielkaartje heb ik ook een data-model uitgeschetst. Zo weet ik hoe de database in Prismic.io eruit komt te zien en zodat ik de indeling ook zelf beter begrijp:
+
+<img src="https://github.com/Amberhva/your-tribe-for-life-profile-card/assets/112861033/bb08bc34-32c7-4898-aade-c20853bb64cf" height="500" width="300">
+
