@@ -8,4 +8,6 @@ Ik heb een custom type aangemaakt in Prismic.io genaamd 'home'. Hierin heb ik ee
 
 ![image](https://github.com/Amberhva/your-tribe-for-life-profile-card/assets/112861033/56dd88a3-40bb-4948-bb4b-7ee40d41ae60)
 
-Elke field heeft een uniek ID waardoor ik die makkelijk kan ophalen binnen mijn project.
+Elke field heeft een uniek ID waardoor ik die makkelijk kan ophalen binnen mijn project. Nadat ik alle changes had opgeslagen en gepushed, ben ik door gegaan om alle content in te vullen in de fields. Zie hieronder: 
+
+![image](https://github.com/Amberhva/your-tribe-for-life-profile-card/assets/112861033/2fb8fc8d-fd8f-4e4a-867d-ba50fe67dce5)
