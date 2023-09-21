@@ -18,7 +18,7 @@ Om dit probleem op te lossen kan ik in de toekomst de volgende dingen doen:
 
 4. **Optimaliseer Animaties:** Gebruik CSS-animaties of overgangen in plaats van JavaScript-animaties wanneer mogelijk.
 
-5.** Debounce en Throttle:** Gebruik debounce- en throttle-technieken om de frequentie van functieaanroepen te beperken bij gebruikersinteracties zoals scrollen of herschalen. Dit voorkomt overmatig werk op de hoofdthread.
+5. ** Debounce en Throttle:** Gebruik debounce- en throttle-technieken om de frequentie van functieaanroepen te beperken bij gebruikersinteracties zoals scrollen of herschalen. Dit voorkomt overmatig werk op de hoofdthread.
 
 6. **Virtualisatie:** Voor lange lijsten of tabellen kun je virtualisatietechnieken implementeren. 
 
@@ -33,3 +33,10 @@ Om dit probleem op te lossen kan ik in de toekomst de volgende dingen doen:
 11. **Async en Defer:** Gebruik de async en defer attributen voor scripttags. Hierdoor kunnen scripts asynchronous of na het voltooien van het HTML-parsen worden geladen, wat het blokkeren vermindert.
 
 12. **Minimaliseer Netwerkverzoeken:** Beperk het aantal netwerkverzoeken door assets samen te voegen, een content delivery network (CDN) te gebruiken en bronnen te optimaliseren.
+
+## 🚪 Accessibility
+Tijdens het testen op accessibility, kwamen de volgende resultaten naar voren:
+
+![image](https://github.com/Amberhva/your-tribe-for-life-profile-card/assets/112861033/22ee6512-c08b-481a-9ec3-c2b4fab0f030)
+
+De title heb ik al toegevoegd aan het document, dus dit probleem is opgelost. Om het meer accessible te maken is door de kleuren van de voorgrond en achtergrond te veranderen naar kleuren wat meer leesbaar is.
