@@ -37,3 +37,11 @@ Deze code is bedoeld voor een Svelte-component en wordt gebruikt om dynamische i
 
 <SliceZone slices={data.slices} {components} />
 ```
+
+Deze code haalt informatie op uit het Prismic-database. Het zoekt specifiek naar de afbeelding genaamd 'amber_pic' en haalt de URL (webadres) van die afbeelding op. Daarnaast worden ook de titel en beschrijving opgehaald om op de webpagina te tonen. Hierdoor wordt een profielpagina gemaakt met een afbeelding, titel en beschrijving.
+```svelte
+<!-- Kijkt naar de ingevulde data in het Prismic database en pakt de url van de foto genaamd 'amber_pic' -->
+            <img class="profile-pic" src={data.amber_pic.url} alt="Amber's picture" width="200" height="200" />
+            <h1>{data.title[0].text}</h1>
+            <p>{data.description}</p>
+```
