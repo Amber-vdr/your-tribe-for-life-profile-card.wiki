@@ -10,4 +10,9 @@ Nadat ik juist meer heb kunnen werken met ```Prismic.io``` in de squadpage, heb 
 ## 🏁 Eindresultaat
 Dit is het uiteindelijke resultaat geworden:
 
+### 📱 Mobiel
+![image](https://github.com/Amberhva/your-tribe-for-life-profile-card/assets/112861033/e78efe85-8d6b-4599-82bf-7aed5330a49e)
+
+
+### 💻 Desktop
 ![image](https://github.com/Amberhva/your-tribe-for-life-profile-card/assets/112861033/b17778f2-29f7-4f46-a08b-05f087205f12)
