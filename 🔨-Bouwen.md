@@ -11,3 +11,29 @@ Ik heb een custom type aangemaakt in Prismic.io genaamd 'home'. Hierin heb ik ee
 Elke field heeft een uniek ID waardoor ik die makkelijk kan ophalen binnen mijn project. Nadat ik alle changes had opgeslagen en gepushed, ben ik door gegaan om alle content in te vullen in de fields. Zie hieronder: 
 
 ![image](https://github.com/Amberhva/your-tribe-for-life-profile-card/assets/112861033/2fb8fc8d-fd8f-4e4a-867d-ba50fe67dce5)
+
+### Code
+
+De code hieronder vraagt een speciale pagina genaamd home op bij het Prismic.io systeem (dat website-inhoud beheert) en haalt de gegevens van die pagina op. Die gegevens worden vervolgens gebruikt om de inhoud van de website te tonen.
+```svelte
+import { createClient } from "$lib/prismicio";
+
+export async function load({ fetch, request }) {
+    const client = createClient({ fetch, request });
+
+    const document = await client.getByUID("home", "page", { fetchLinks: ["homepage.content", "homepage.title", "homepage.image", "homepage.slices"] });
+
+    return document.data;
+}
+```
+
+Deze code is bedoeld voor een Svelte-component en wordt gebruikt om dynamische inhoud op een webpagina te tonen. Het haalt gegevens op uit data en gebruikt de SliceZone om verschillende secties of "slices" van inhoud weer te geven op basis van de data.slices en de beschikbare components.
+```svelte
+<script>
+    export let data;
+    import { SliceZone } from "@prismicio/svelte";
+    import { components } from "$lib/slices";
+</script>
+
+<SliceZone slices={data.slices} {components} />
+```
