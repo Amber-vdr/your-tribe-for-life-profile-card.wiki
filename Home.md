@@ -1,6 +1,5 @@
 Neem eens een kijkje door mijn wiki:
 
-* 📄  [Debriefing]()
 * 🔍  [Analyseren]()
 * ✏️  [Ontwerpen]()
 * 🔨  [Bouwen]()
