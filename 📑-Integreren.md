@@ -1,1 +1,1 @@
-aggsdgsdg
+Mijn visitekaartje staat online op Vercel: [Visitekaartje - Amber v/d Reijden](https://your-tribe-for-life-profile-card-swart.vercel.app)
