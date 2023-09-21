@@ -8,4 +8,4 @@ Neem eens een kijkje door mijn wiki:
 * 🎮  [Testen]()
 
 Neem eens een kijkje door de applicatie:
-* 💻 [Code]()
+* 💻 [Code](https://github.com/Amberhva/your-tribe-for-life-profile-card)
